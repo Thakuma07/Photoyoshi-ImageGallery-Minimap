@@ -2,7 +2,9 @@
 
 A premium, highly interactive image gallery featuring a smooth, responsive minimap for navigation. Built with performance and aesthetics in mind, Photoyoshi offers a seamless user experience for exploring visual content.
 
----
+<img width="1920" height="1080" alt="Screenshot (245)" src="https://github.com/user-attachments/assets/6186e3ba-230b-4698-8500-8bf48b1c4e2c" />
+
+
 
 ## ✨ Features
 
